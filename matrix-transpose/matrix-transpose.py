@@ -10,5 +10,5 @@ def matrix_transpose(A: list) -> np.ndarray:
 
     tmp = []
     for i in range(matA_dim[0]):
-        tmp.append(A[i][:])  
+        tmp.append(A[i])
     return np.stack((tmp), axis=1)

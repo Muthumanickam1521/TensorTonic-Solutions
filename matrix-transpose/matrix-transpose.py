@@ -8,4 +8,5 @@ def matrix_transpose(A: list) -> np.ndarray:
     tmp = []
     for i in range(len(A)):
         tmp.append(A[i])
-    return np.stack((tmp), axis=1)
+    tmp = np.stack((tmp), axis=1)
+    return tmp

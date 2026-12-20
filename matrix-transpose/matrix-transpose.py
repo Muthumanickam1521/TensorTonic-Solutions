@@ -4,10 +4,8 @@ def matrix_transpose(A: list) -> np.ndarray:
     """
     Returns the transposed matrix as a NumPy array.
     """
-    A = np.array(A)
-    matA_dim = A.shape
-
+    #A = np.array(A)
     tmp = []
-    for i in range(matA_dim[0]):
+    for i in range(len(A)):
         tmp.append(A[i])
     return np.stack((tmp), axis=1)
